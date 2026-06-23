@@ -31,23 +31,18 @@ JobPostAI fixes this. Paste in your role details, get a rewritten job post that:
 - HR generalists at companies under 50 people
 - Founders building their first team
 
-## Related tools
-
-- [free job description generator](https://jobpostai-app.pages.dev) — free, no signup
-- [ai job post writer](https://jobpostai-app.pages.dev) — instant results
-- [job posting template small business](https://jobpostai-app.pages.dev) — b2b focused
-- [HiringAudit](https://jobpostai-app.pages.dev/submit) — full $29 analysis
-
-## Other BaseAI Tools
-
-| Tool | What it does |
-|------|-------------|
-| [ContentBase](https://contentbase-crw.pages.dev) | AI listing optimizer for Etsy/Shopify/Amazon |
-| [HostAI](https://hostai.pages.dev) | Airbnb/Booking/Vrbo listing optimizer |
-| [ReviewReply](https://reviewreply.pages.dev) | AI responses to Google/TripAdvisor reviews |
-| [RepurposeAI](https://repurposeai-v2.pages.dev) | Repurpose content across 8 platforms |
-| [ProposalAI](https://proposalai-app.pages.dev) | Winning freelance proposals in 30 seconds |
-
 ---
 
 Built by [BaseAI Tools](https://baseaitools.com) · hello@baseaitools.com
+
+## Other BaseAI Tools
+
+- [ReviewReply](https://reviewreply.pages.dev) — AI replies to Google/TripAdvisor/Airbnb reviews
+- [HostAI](https://hostai.pages.dev) — Airbnb/STR listing optimizer
+- [ContentBase](https://contentbase-crw.pages.dev) — Etsy/Shopify listing optimizer
+- [ProposalAI](https://proposalai-app.pages.dev) — Freelance proposal generator
+- [JobPostAI](https://jobpostai-app.pages.dev) — Job posting writer
+- [InvoiceChaser](https://invoicechaser-app.pages.dev) — Invoice payment reminder generator
+- [RepurposeAI](https://repurposeai-v2.pages.dev) — Turn one piece of content into 10
+
+All free to start, no signup. Full suite at [baseaitools.com](https://baseaitools.com).
